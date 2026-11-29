@@ -7,6 +7,13 @@
 # Exotic Garden - Slimefun 6 (Drake Framework Port)
 ### *Natively Updated for 1.21.11*
 
+> ### 🏰 Join the Official DrakesCraft Community!
+> 
+> * 🎮 **Server IP**: `mc.drakescraft.cl` *(Java 1.21.11 & Bedrock Port 25565 / 19132)*
+> * 💬 **Official Discord**: [discord.gg/drakescraft](https://discord.gg/rv3vtXZTk7) — *Check out `#general-english`!*
+> * 🌐 **Website & Guides**: [web.drakescraft.cl](https://web.drakescraft.cl) — 🛒 **Store**: [web.drakescraft.cl/store](https://web.drakescraft.cl/store.html)
+> 
+
 Este addon ha sido portado y optimizado como parte del ecosistema **Slimefun 6** dentro del **Drake Framework**.
 
 ---
